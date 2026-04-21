@@ -107,7 +107,7 @@ Each model is evaluated using:
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/your-username/mobilehealth-har.git
+git clone https://github.com/MariamSamir99/mobilehealth-har.git
 cd mobilehealth-har
 pip install -r requirements.txt
 ```
